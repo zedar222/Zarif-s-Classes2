@@ -1,0 +1,6 @@
+{
+  "name": "Zarif's Classes",
+  "description": "Official exam taking and progress tracking app for Zarif's Classes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
